@@ -1,0 +1,85 @@
+:: Synchronizing package databases...
+ core downloading...
+ extra downloading...
+ multilib downloading...
+ chaotic-aur downloading...
+error: failed retrieving file 'core.db' from mirror.del2.albony.in : Could not resolve host: mirror.del2.albony.in
+warning: fatal error from mirror.del2.albony.in, skipping for the remainder of this transaction
+error: failed retrieving file 'extra.db' from mirror.del2.albony.in : Failed to connect to mirror.del2.albony.in port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'multilib.db' from mirror.del2.albony.in : Failed to connect to mirror.del2.albony.in port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'chaotic-aur.db' from geo-mirror.chaotic.cx : Could not resolve host: geo-mirror.chaotic.cx
+warning: fatal error from geo-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'core.db' from mirrors.saswata.cc : Could not resolve host: mirrors.saswata.cc
+warning: fatal error from mirrors.saswata.cc, skipping for the remainder of this transaction
+error: failed retrieving file 'extra.db' from mirrors.saswata.cc : Failed to connect to mirrors.saswata.cc port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'multilib.db' from mirrors.saswata.cc : Failed to connect to mirrors.saswata.cc port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'chaotic-aur.db' from cdn-mirror.chaotic.cx : Could not resolve host: cdn-mirror.chaotic.cx
+warning: fatal error from cdn-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'extra.db' from mirrors.abhy.me : Could not resolve host: mirrors.abhy.me
+warning: fatal error from mirrors.abhy.me, skipping for the remainder of this transaction
+error: failed retrieving file 'multilib.db' from mirrors.abhy.me : Failed to connect to mirrors.abhy.me port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'core.db' from mirrors.abhy.me : Failed to connect to mirrors.abhy.me port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'chaotic-aur.db' from br-mirror.chaotic.cx : Could not resolve host: br-mirror.chaotic.cx
+warning: fatal error from br-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'extra.db' from in-mirror.garudalinux.org : Could not resolve host: in-mirror.garudalinux.org
+warning: fatal error from in-mirror.garudalinux.org, skipping for the remainder of this transaction
+error: failed retrieving file 'multilib.db' from in-mirror.garudalinux.org : Failed to connect to in-mirror.garudalinux.org port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'core.db' from in-mirror.garudalinux.org : Failed to connect to in-mirror.garudalinux.org port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'chaotic-aur.db' from cl-mirror.chaotic.cx : Could not resolve host: cl-mirror.chaotic.cx
+warning: fatal error from cl-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'extra.db' from in.mirrors.cicku.me : Could not resolve host: in.mirrors.cicku.me
+warning: fatal error from in.mirrors.cicku.me, skipping for the remainder of this transaction
+error: failed retrieving file 'multilib.db' from in.mirrors.cicku.me : Failed to connect to in.mirrors.cicku.me port 80 after 0 ms: Could not connect to server
+error: failed retrieving file 'core.db' from in.mirrors.cicku.me : Failed to connect to in.mirrors.cicku.me port 80 after 0 ms: Could not connect to server
+error: failed retrieving file 'chaotic-aur.db' from cl-2-mirror.chaotic.cx : Could not resolve host: cl-2-mirror.chaotic.cx
+warning: fatal error from cl-2-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'extra.db' from mirrors.nxtgen.com : Could not resolve host: mirrors.nxtgen.com
+warning: fatal error from mirrors.nxtgen.com, skipping for the remainder of this transaction
+error: failed retrieving file 'multilib.db' from mirrors.nxtgen.com : Failed to connect to mirrors.nxtgen.com port 80 after 0 ms: Could not connect to server
+error: failed retrieving file 'core.db' from mirrors.nxtgen.com : Failed to connect to mirrors.nxtgen.com port 80 after 0 ms: Could not connect to server
+error: failed retrieving file 'chaotic-aur.db' from de-2-mirror.chaotic.cx : Could not resolve host: de-2-mirror.chaotic.cx
+warning: fatal error from de-2-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'extra.db' from in.arch.niranjan.co : Could not resolve host: in.arch.niranjan.co
+warning: fatal error from in.arch.niranjan.co, skipping for the remainder of this transaction
+error: failed retrieving file 'multilib.db' from in.arch.niranjan.co : Failed to connect to in.arch.niranjan.co port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'core.db' from in.arch.niranjan.co : Failed to connect to in.arch.niranjan.co port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'chaotic-aur.db' from de-4-mirror.chaotic.cx : Could not resolve host: de-4-mirror.chaotic.cx
+warning: fatal error from de-4-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'extra.db' from archlinux.kushwanthreddy.com : Could not resolve host: archlinux.kushwanthreddy.com
+warning: fatal error from archlinux.kushwanthreddy.com, skipping for the remainder of this transaction
+error: failed retrieving file 'multilib.db' from archlinux.kushwanthreddy.com : Failed to connect to archlinux.kushwanthreddy.com port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'core.db' from archlinux.kushwanthreddy.com : Failed to connect to archlinux.kushwanthreddy.com port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'chaotic-aur.db' from gb-mirror.chaotic.cx : Could not resolve host: gb-mirror.chaotic.cx
+warning: fatal error from gb-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'extra.db' from mirror.maa.albony.in : Could not resolve host: mirror.maa.albony.in
+warning: fatal error from mirror.maa.albony.in, skipping for the remainder of this transaction
+error: failed retrieving file 'multilib.db' from mirror.maa.albony.in : Failed to connect to mirror.maa.albony.in port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'core.db' from mirror.maa.albony.in : Failed to connect to mirror.maa.albony.in port 443 after 0 ms: Could not connect to server
+error: failed retrieving file 'chaotic-aur.db' from gr-mirror.chaotic.cx : Could not resolve host: gr-mirror.chaotic.cx
+warning: fatal error from gr-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'extra.db' from mirror.sahil.world : Could not resolve host: mirror.sahil.world
+warning: fatal error from mirror.sahil.world, skipping for the remainder of this transaction
+error: failed retrieving file 'multilib.db' from mirror.sahil.world : Failed to connect to mirror.sahil.world port 80 after 0 ms: Could not connect to server
+error: failed retrieving file 'core.db' from mirror.sahil.world : Failed to connect to mirror.sahil.world port 80 after 0 ms: Could not connect to server
+error: failed retrieving file 'chaotic-aur.db' from in-mirror.chaotic.cx : Could not resolve host: in-mirror.chaotic.cx
+warning: fatal error from in-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'chaotic-aur.db' from in-2-mirror.chaotic.cx : Could not resolve host: in-2-mirror.chaotic.cx
+warning: fatal error from in-2-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'chaotic-aur.db' from in-4-mirror.chaotic.cx : Could not resolve host: in-4-mirror.chaotic.cx
+warning: fatal error from in-4-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'chaotic-aur.db' from sg-mirror.chaotic.cx : Could not resolve host: sg-mirror.chaotic.cx
+warning: fatal error from sg-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'chaotic-aur.db' from kr-mirror.chaotic.cx : Could not resolve host: kr-mirror.chaotic.cx
+warning: fatal error from kr-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'chaotic-aur.db' from es-mirror.chaotic.cx : Could not resolve host: es-mirror.chaotic.cx
+warning: fatal error from es-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'chaotic-aur.db' from es-2-mirror.chaotic.cx : Could not resolve host: es-2-mirror.chaotic.cx
+warning: fatal error from es-2-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'chaotic-aur.db' from us-mi-mirror.chaotic.cx : Could not resolve host: us-mi-mirror.chaotic.cx
+warning: fatal error from us-mi-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'chaotic-aur.db' from us-ut-mirror.chaotic.cx : Could not resolve host: us-ut-mirror.chaotic.cx
+warning: fatal error from us-ut-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed retrieving file 'chaotic-aur.db' from vn-mirror.chaotic.cx : Could not resolve host: vn-mirror.chaotic.cx
+warning: fatal error from vn-mirror.chaotic.cx, skipping for the remainder of this transaction
+error: failed to synchronize all databases (failed to retrieve some files)
+ -> error refreshing databases - exit status 1

@@ -1,0 +1,5 @@
+tr -> translate command -> tr : '\n'(every colon becomes newline)
+echo -> prints text or file to screen -> echo "hello world"
+file -> shows metadata and types of files -> file ./main 
+type -> show type of commands built_in, shell_functions or path -> type history or type path
+uname -> uname will shows all sorts of machine info -> uname -a
