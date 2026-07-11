@@ -1,0 +1,771 @@
+{
+  "meta": {
+    "last_updated_at": "2026-07-10T23:59:59Z"
+  },
+  "data": {
+    "ADA": {
+      "code": "ADA",
+      "value": 5.997201917
+    },
+    "AED": {
+      "code": "AED",
+      "value": 3.6733005669
+    },
+    "AFN": {
+      "code": "AFN",
+      "value": 66.5170105933
+    },
+    "ALL": {
+      "code": "ALL",
+      "value": 82.1200093713
+    },
+    "AMD": {
+      "code": "AMD",
+      "value": 367.3800525134
+    },
+    "ANG": {
+      "code": "ANG",
+      "value": 1.7880002062
+    },
+    "AOA": {
+      "code": "AOA",
+      "value": 912.8430954457
+    },
+    "ARB": {
+      "code": "ARB",
+      "value": 10.7580956753
+    },
+    "ARS": {
+      "code": "ARS",
+      "value": 1487.0032899132
+    },
+    "AUD": {
+      "code": "AUD",
+      "value": 1.4380001934
+    },
+    "AVAX": {
+      "code": "AVAX",
+      "value": 0.1482561621
+    },
+    "AWG": {
+      "code": "AWG",
+      "value": 1.79
+    },
+    "AZN": {
+      "code": "AZN",
+      "value": 1.7
+    },
+    "BAM": {
+      "code": "BAM",
+      "value": 1.7136003006
+    },
+    "BBD": {
+      "code": "BBD",
+      "value": 2
+    },
+    "BDT": {
+      "code": "BDT",
+      "value": 123.2300222929
+    },
+    "BGN": {
+      "code": "BGN",
+      "value": 1.6650003097
+    },
+    "BHD": {
+      "code": "BHD",
+      "value": 0.376
+    },
+    "BIF": {
+      "code": "BIF",
+      "value": 2985.0504257851
+    },
+    "BMD": {
+      "code": "BMD",
+      "value": 1
+    },
+    "BNB": {
+      "code": "BNB",
+      "value": 0.0017379182
+    },
+    "BND": {
+      "code": "BND",
+      "value": 1.2920001683
+    },
+    "BOB": {
+      "code": "BOB",
+      "value": 10.2200013407
+    },
+    "BRL": {
+      "code": "BRL",
+      "value": 5.1088005245
+    },
+    "BSD": {
+      "code": "BSD",
+      "value": 1
+    },
+    "BTC": {
+      "code": "BTC",
+      "value": 0.0000155913
+    },
+    "BTN": {
+      "code": "BTN",
+      "value": 95.5479559084
+    },
+    "BWP": {
+      "code": "BWP",
+      "value": 13.1752014803
+    },
+    "BYN": {
+      "code": "BYN",
+      "value": 2.8700004919
+    },
+    "BYR": {
+      "code": "BYR",
+      "value": 19600
+    },
+    "BZD": {
+      "code": "BZD",
+      "value": 2
+    },
+    "CAD": {
+      "code": "CAD",
+      "value": 1.4155001777
+    },
+    "CDF": {
+      "code": "CDF",
+      "value": 2247.5603213206
+    },
+    "CHF": {
+      "code": "CHF",
+      "value": 0.8086001101
+    },
+    "CLF": {
+      "code": "CLF",
+      "value": 0.0226300028
+    },
+    "CLP": {
+      "code": "CLP",
+      "value": 924.5300973088
+    },
+    "CNY": {
+      "code": "CNY",
+      "value": 6.7810009633
+    },
+    "COP": {
+      "code": "COP",
+      "value": 3248.4703402235
+    },
+    "CRC": {
+      "code": "CRC",
+      "value": 455.4392532314
+    },
+    "CUC": {
+      "code": "CUC",
+      "value": 1
+    },
+    "CUP": {
+      "code": "CUP",
+      "value": 24
+    },
+    "CVE": {
+      "code": "CVE",
+      "value": 96.680010262
+    },
+    "CZK": {
+      "code": "CZK",
+      "value": 21.2607041654
+    },
+    "DAI": {
+      "code": "DAI",
+      "value": 0.9985441283
+    },
+    "DJF": {
+      "code": "DJF",
+      "value": 177.721
+    },
+    "DKK": {
+      "code": "DKK",
+      "value": 6.5493211405
+    },
+    "DOP": {
+      "code": "DOP",
+      "value": 58.6300079603
+    },
+    "DOT": {
+      "code": "DOT",
+      "value": 1.1394220405
+    },
+    "DZD": {
+      "code": "DZD",
+      "value": 133.5480150656
+    },
+    "EGP": {
+      "code": "EGP",
+      "value": 49.6100053059
+    },
+    "ERN": {
+      "code": "ERN",
+      "value": 15
+    },
+    "ETB": {
+      "code": "ETB",
+      "value": 159.380029035
+    },
+    "ETH": {
+      "code": "ETH",
+      "value": 0.0005568427
+    },
+    "EUR": {
+      "code": "EUR",
+      "value": 0.8761481147
+    },
+    "FJD": {
+      "code": "FJD",
+      "value": 2.2328002933
+    },
+    "FKP": {
+      "code": "FKP",
+      "value": 0.7463181852
+    },
+    "GBP": {
+      "code": "GBP",
+      "value": 0.7461771289
+    },
+    "GEL": {
+      "code": "GEL",
+      "value": 2.6376003384
+    },
+    "GGP": {
+      "code": "GGP",
+      "value": 0.7463181813
+    },
+    "GHS": {
+      "code": "GHS",
+      "value": 11.4527018855
+    },
+    "GIP": {
+      "code": "GIP",
+      "value": 0.7463181933
+    },
+    "GMD": {
+      "code": "GMD",
+      "value": 75.0500113776
+    },
+    "GNF": {
+      "code": "GNF",
+      "value": 8791.0011532323
+    },
+    "GTQ": {
+      "code": "GTQ",
+      "value": 7.6270014496
+    },
+    "GYD": {
+      "code": "GYD",
+      "value": 208.8900228518
+    },
+    "HKD": {
+      "code": "HKD",
+      "value": 7.8398010347
+    },
+    "HNL": {
+      "code": "HNL",
+      "value": 26.7728049344
+    },
+    "HRK": {
+      "code": "HRK",
+      "value": 6.5994396929
+    },
+    "HTG": {
+      "code": "HTG",
+      "value": 133.0300178008
+    },
+    "HUF": {
+      "code": "HUF",
+      "value": 311.6700443655
+    },
+    "IDR": {
+      "code": "IDR",
+      "value": 18068.002267052
+    },
+    "ILS": {
+      "code": "ILS",
+      "value": 3.007600356
+    },
+    "IMP": {
+      "code": "IMP",
+      "value": 0.7463182351
+    },
+    "INR": {
+      "code": "INR",
+      "value": 95.4000109959
+    },
+    "IQD": {
+      "code": "IQD",
+      "value": 1310.5201949676
+    },
+    "IRR": {
+      "code": "IRR",
+      "value": 1374373.5973242
+    },
+    "ISK": {
+      "code": "ISK",
+      "value": 125.6400130813
+    },
+    "JEP": {
+      "code": "JEP",
+      "value": 0.746318243
+    },
+    "JMD": {
+      "code": "JMD",
+      "value": 158.9170246948
+    },
+    "JOD": {
+      "code": "JOD",
+      "value": 0.71
+    },
+    "JPY": {
+      "code": "JPY",
+      "value": 161.6990201572
+    },
+    "KES": {
+      "code": "KES",
+      "value": 129.199977676
+    },
+    "KGS": {
+      "code": "KGS",
+      "value": 87.4500131591
+    },
+    "KHR": {
+      "code": "KHR",
+      "value": 4036.0007448827
+    },
+    "KMF": {
+      "code": "KMF",
+      "value": 431.2400842901
+    },
+    "KPW": {
+      "code": "KPW",
+      "value": 900.0000980333
+    },
+    "KRW": {
+      "code": "KRW",
+      "value": 1499.3701957467
+    },
+    "KWD": {
+      "code": "KWD",
+      "value": 0.3096000416
+    },
+    "KYD": {
+      "code": "KYD",
+      "value": 0.83333
+    },
+    "KZT": {
+      "code": "KZT",
+      "value": 474.2200579872
+    },
+    "LAK": {
+      "code": "LAK",
+      "value": 22457.004112147
+    },
+    "LBP": {
+      "code": "LBP",
+      "value": 89500.015384859
+    },
+    "LKR": {
+      "code": "LKR",
+      "value": 335.7500419636
+    },
+    "LRD": {
+      "code": "LRD",
+      "value": 181.6200339453
+    },
+    "LSL": {
+      "code": "LSL",
+      "value": 16.3200030911
+    },
+    "LTC": {
+      "code": "LTC",
+      "value": 0.0223435047
+    },
+    "LTL": {
+      "code": "LTL",
+      "value": 3.0242945161
+    },
+    "LVL": {
+      "code": "LVL",
+      "value": 0.61557986
+    },
+    "LYD": {
+      "code": "LYD",
+      "value": 6.3955011449
+    },
+    "MAD": {
+      "code": "MAD",
+      "value": 9.3238009586
+    },
+    "MATIC": {
+      "code": "MATIC",
+      "value": 12.5751360892
+    },
+    "MDL": {
+      "code": "MDL",
+      "value": 17.4300024895
+    },
+    "MGA": {
+      "code": "MGA",
+      "value": 4300.0004632428
+    },
+    "MKD": {
+      "code": "MKD",
+      "value": 53.7900059129
+    },
+    "MMK": {
+      "code": "MMK",
+      "value": 2099.6803640085
+    },
+    "MNT": {
+      "code": "MNT",
+      "value": 3587.1846942278
+    },
+    "MOP": {
+      "code": "MOP",
+      "value": 8.0750011137
+    },
+    "MRO": {
+      "code": "MRO",
+      "value": 356.999828
+    },
+    "MRU": {
+      "code": "MRU",
+      "value": 39.826067173
+    },
+    "MUR": {
+      "code": "MUR",
+      "value": 47.0700060553
+    },
+    "MVR": {
+      "code": "MVR",
+      "value": 15.4600024792
+    },
+    "MWK": {
+      "code": "MWK",
+      "value": 1733.6732186765
+    },
+    "MXN": {
+      "code": "MXN",
+      "value": 17.4880029291
+    },
+    "MYR": {
+      "code": "MYR",
+      "value": 4.07000049
+    },
+    "MZN": {
+      "code": "MZN",
+      "value": 63.5400115963
+    },
+    "NAD": {
+      "code": "NAD",
+      "value": 16.3450028235
+    },
+    "NGN": {
+      "code": "NGN",
+      "value": 1376.7202661449
+    },
+    "NIO": {
+      "code": "NIO",
+      "value": 36.7675018305
+    },
+    "NOK": {
+      "code": "NOK",
+      "value": 9.7827013693
+    },
+    "NPR": {
+      "code": "NPR",
+      "value": 152.5190295766
+    },
+    "NZD": {
+      "code": "NZD",
+      "value": 1.7360002439
+    },
+    "OMR": {
+      "code": "OMR",
+      "value": 0.3850000671
+    },
+    "OP": {
+      "code": "OP",
+      "value": 9.6579867541
+    },
+    "PAB": {
+      "code": "PAB",
+      "value": 1.0000001566
+    },
+    "PEN": {
+      "code": "PEN",
+      "value": 3.4002003726
+    },
+    "PGK": {
+      "code": "PGK",
+      "value": 4.383100651
+    },
+    "PHP": {
+      "code": "PHP",
+      "value": 61.5170103434
+    },
+    "PKR": {
+      "code": "PKR",
+      "value": 277.8700434602
+    },
+    "PLN": {
+      "code": "PLN",
+      "value": 3.7871004297
+    },
+    "PYG": {
+      "code": "PYG",
+      "value": 6080.210643395
+    },
+    "QAR": {
+      "code": "QAR",
+      "value": 3.6410004586
+    },
+    "RON": {
+      "code": "RON",
+      "value": 4.58640048
+    },
+    "RSD": {
+      "code": "RSD",
+      "value": 102.8300113015
+    },
+    "RUB": {
+      "code": "RUB",
+      "value": 77.0022134288
+    },
+    "RWF": {
+      "code": "RWF",
+      "value": 1466.6202259925
+    },
+    "SAR": {
+      "code": "SAR",
+      "value": 3.7546004634
+    },
+    "SBD": {
+      "code": "SBD",
+      "value": 8.0890275506
+    },
+    "SCR": {
+      "code": "SCR",
+      "value": 14.8558022945
+    },
+    "SDG": {
+      "code": "SDG",
+      "value": 601.5
+    },
+    "SEK": {
+      "code": "SEK",
+      "value": 9.6617011482
+    },
+    "SGD": {
+      "code": "SGD",
+      "value": 1.2918002348
+    },
+    "SHP": {
+      "code": "SHP",
+      "value": 0.7455000941
+    },
+    "SLE": {
+      "code": "SLE",
+      "value": 22.8848939135
+    },
+    "SLL": {
+      "code": "SLL",
+      "value": 22824.903410938
+    },
+    "SOL": {
+      "code": "SOL",
+      "value": 0.0128016815
+    },
+    "SOS": {
+      "code": "SOS",
+      "value": 571.4500849673
+    },
+    "SRD": {
+      "code": "SRD",
+      "value": 37.7100058949
+    },
+    "STD": {
+      "code": "STD",
+      "value": 21644.989015611
+    },
+    "STN": {
+      "code": "STN",
+      "value": 21.6449878671
+    },
+    "SVC": {
+      "code": "SVC",
+      "value": 8.75
+    },
+    "SYP": {
+      "code": "SYP",
+      "value": 121.4800128409
+    },
+    "SZL": {
+      "code": "SZL",
+      "value": 16.334301747
+    },
+    "THB": {
+      "code": "THB",
+      "value": 33.270004051
+    },
+    "TJS": {
+      "code": "TJS",
+      "value": 9.2438015906
+    },
+    "TMT": {
+      "code": "TMT",
+      "value": 3.5
+    },
+    "TND": {
+      "code": "TND",
+      "value": 2.9265005656
+    },
+    "TOP": {
+      "code": "TOP",
+      "value": 2.3855003764
+    },
+    "TRX": {
+      "code": "TRX",
+      "value": 3.0249065725
+    },
+    "TRY": {
+      "code": "TRY",
+      "value": 46.9845076305
+    },
+    "TTD": {
+      "code": "TTD",
+      "value": 6.7624009346
+    },
+    "TWD": {
+      "code": "TWD",
+      "value": 32.1490044546
+    },
+    "TZS": {
+      "code": "TZS",
+      "value": 2614.000364682
+    },
+    "UAH": {
+      "code": "UAH",
+      "value": 44.6405088479
+    },
+    "UGX": {
+      "code": "UGX",
+      "value": 3682.9003854313
+    },
+    "USD": {
+      "code": "USD",
+      "value": 1
+    },
+    "USDC": {
+      "code": "USDC",
+      "value": 0.998484367
+    },
+    "USDT": {
+      "code": "USDT",
+      "value": 0.9990648315
+    },
+    "UYU": {
+      "code": "UYU",
+      "value": 40.2690075643
+    },
+    "UZS": {
+      "code": "UZS",
+      "value": 12050.001621671
+    },
+    "VEF": {
+      "code": "VEF",
+      "value": 70618922.968527
+    },
+    "VES": {
+      "code": "VES",
+      "value": 706.1892173416
+    },
+    "VND": {
+      "code": "VND",
+      "value": 26270.004404349
+    },
+    "VUV": {
+      "code": "VUV",
+      "value": 119.8458997034
+    },
+    "WST": {
+      "code": "WST",
+      "value": 2.7608927704
+    },
+    "XAF": {
+      "code": "XAF",
+      "value": 574.7200654507
+    },
+    "XAG": {
+      "code": "XAG",
+      "value": 0.0167189569
+    },
+    "XAU": {
+      "code": "XAU",
+      "value": 0.0002432229
+    },
+    "XCD": {
+      "code": "XCD",
+      "value": 2.7
+    },
+    "XCG": {
+      "code": "XCG",
+      "value": 1.8019749453
+    },
+    "XDR": {
+      "code": "XDR",
+      "value": 0.7355700945
+    },
+    "XOF": {
+      "code": "XOF",
+      "value": 574.7200950038
+    },
+    "XPD": {
+      "code": "XPD",
+      "value": 0.0007803468
+    },
+    "XPF": {
+      "code": "XPF",
+      "value": 104.6500115442
+    },
+    "XPT": {
+      "code": "XPT",
+      "value": 0.0006119982
+    },
+    "XRP": {
+      "code": "XRP",
+      "value": 0.9062375537
+    },
+    "YER": {
+      "code": "YER",
+      "value": 237.1000371496
+    },
+    "ZAR": {
+      "code": "ZAR",
+      "value": 16.3512023455
+    },
+    "ZMK": {
+      "code": "ZMK",
+      "value": 9001.2
+    },
+    "ZMW": {
+      "code": "ZMW",
+      "value": 18.1500029392
+    },
+    "ZWG": {
+      "code": "ZWG",
+      "value": 26.7229780183
+    },
+    "ZWL": {
+      "code": "ZWL",
+      "value": 66773.356368268
+    }
+  }
+}
