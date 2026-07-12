@@ -1,2 +1,1 @@
-build/main.o: src/main.cpp src/ui/ui.cpp
-src/ui/ui.cpp:
+build/main.o: src/main.cpp
