@@ -1,6 +1,6 @@
 file:=main.cpp
 std:=17
-# flag:= -g -Wall -Werror -Wpedantic
+flag:= -g -Wall -Werror -Wpedantic
 lib:= -lfmt
 bin:=main
 
