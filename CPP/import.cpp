@@ -1,6 +1,5 @@
-import std;
+import math;
 
 int main() {
-  std::cout << "Hello World\n";
   return 0;
 }
