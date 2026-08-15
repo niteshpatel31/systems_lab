@@ -12,5 +12,5 @@ build:
 	@g++ $(file) $(lib) -std=c++$(std) -o $(bin)
 
 run:
-	@./main
+	@exec $(bin)
 
