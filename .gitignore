@@ -1,0 +1,249 @@
+*.out
+*.exe
+*.dll
+*.so
+*.so.*
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.class
+*.jar
+*.war
+*.ear
+*.pyc
+*.pyo
+*.pyd
+*.cubin
+*.fatbin
+*.ptx
+*.sass
+*.bin
+
+# Common generated executable names
+/main
+/a.out
+/a.exe
+/main.exe
+/debug
+/release
+
+# ==========================================
+# C / C++ BUILD ARTIFACTS
+# ==========================================
+
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+*.d
+*.pch
+*.gch
+*.ilk
+*.pdb
+*.idb
+*.ipch
+*.manifest
+*.res
+
+# CMake
+/build/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/compile_commands.json
+/Makefile.generated
+
+# Autotools
+/aclocal.m4
+/autom4te.cache/
+/config.log
+/config.status
+/config.cache
+/libtool
+/ltmain.sh
+/Makefile.in
+/missing
+/install-sh
+/depcomp
+/.deps/
+/.libs/
+
+# ==========================================
+# CUDA
+# ==========================================
+
+*.cudafe*
+*.fatbin.c
+*.module_id
+*.gpu
+cuda-db.*
+
+# ==========================================
+# JAVA / KOTLIN / GRADLE
+# ==========================================
+
+*.class
+*.jar
+*.war
+*.ear
+
+# Gradle
+.gradle/
+/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Maven
+/target/
+
+# Kotlin
+.kotlin/
+out/
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ==========================================
+# PYTHON
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# Testing & coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ==========================================
+# BASH / SHELL
+# ==========================================
+
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+*.pid
+*.seed
+
+# ==========================================
+# EDITORS & IDEs
+# ==========================================
+
+.vscode/
+*.code-workspace
+*.sublime-workspace
+*.sublime-project
+*.kate-swp
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+Session.vim
+.netrwhist
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# LOGS & TEMPORARY FILES
+# ==========================================
+
+*.log
+*.temp
+*.temp.*
+*.orig
+*.rej
+*.old
+*.cache
+*.pid
+*.lock
+
+# ==========================================
+# GENERATED DOCUMENTATION
+# ==========================================
+
+/docs/html/
+/docs/latex/
+/html/
+/latex/
+
+# ==========================================
+# ENVIRONMENT & SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==========================================
+# LOCAL DATABASES & DATA
+# ==========================================
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# ==========================================
+# PROJECT-SPECIFIC OUTPUT
+# ==========================================
+
+/output/
+/outputs/
+/artifacts/
+/results/
+/logs/
+/tmp/
+/temp/
+
