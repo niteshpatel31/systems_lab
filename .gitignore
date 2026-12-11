@@ -20,14 +20,8 @@
 *.ptx
 *.sass
 *.bin
+main
 
-# Common generated executable names
-/main
-/a.out
-/a.exe
-/main.exe
-/debug
-/release
 
 # ==========================================
 # C / C++ BUILD ARTIFACTS

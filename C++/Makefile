@@ -1,16 +1,21 @@
-file:=main.cpp
-std:=17
-flag:= -g -Wall -Werror -Wpedantic
-lib:= -lfmt
-bin:=main
+CXX      := g++
+CXXFLAGS := -std=c++23 -g -Wall -Werror -Wextra -fsanitize=address,undefined
+LDFLAGS  := -lfmt
 
-.PHONY: all build run
+file     ?= test.cpp 
+TARGET   := main 
+DEPS     := $(wildcard *.hpp *.h)
 
-all: build run
+.PHONY: run clean FORCE
 
-build:
-	@g++ $(file) $(lib) -std=c++$(std) -o $(bin)
+run: $(TARGET)
+	@./$(TARGET)
+$(TARGET): $(file) $(DEPS) FORCE
+	@if [ "$$(cat .last_src 2>/dev/null)" != "$(file)" ] || [ "$(file)" -nt "$(TARGET)" ] || [ ! -f "$(TARGET)" ]; then \
+		$(CXX) $(CXXFLAGS) $(file) -o $(TARGET) $(LDFLAGS) && echo "$(file)" > .last_src; \
+	fi
 
-run:
-	@exec $(bin)
+FORCE:
 
+clean:
+	@rm -rf *.o $(TARGET) output .last_src
