@@ -1,0 +1,19 @@
+body {
+			display: flex;
+			flex-direction: column;
+			background: red;
+			padding: 0px;
+			margin: 0px;
+			width: 100vw;
+			height: 100vh;
+		}
+
+		.upper {
+			background: blue;
+			flex: 2;
+		}
+
+		.lower {
+			background: whitesmoke;
+			flex: 1;
+}
